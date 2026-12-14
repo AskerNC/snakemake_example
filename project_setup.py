@@ -611,10 +611,10 @@ class _InterceptHandler(logging.Handler):
         except ValueError:
             level = record.levelno
 
-        # Walk back to the frame that actually issued the log call, so loguru
-        # reports the right source location instead of this handler
-        frame, depth = logging.currentframe(), 2
-        while frame and frame.f_code.co_filename == logging.__file__:
+        # Walk back from this frame past the logging module's own frames to the frame
+        # that issued the log call, so loguru reports the right source location
+        frame, depth = inspect.currentframe(), 0
+        while frame and (depth == 0 or frame.f_code.co_filename == logging.__file__):
             frame, depth = frame.f_back, depth + 1
 
         logger.opt(depth=depth, exception=record.exc_info).log(
