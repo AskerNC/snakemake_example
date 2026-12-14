@@ -1,0 +1,2 @@
+2026-12-14 11:31:14 | INFO     | project_setup:file_setup:322 | Logging configured for rule 'stata_analysis' | input={'sim_data_shocked': 'C:/Users/hms467/Dropbox/github/snakemake_example/data/dgp/add_shocks/sim_data_shocked.csv'} | output={'stata_results': 'C:/Users/hms467/Dropbox/github/snakemake_example/analysis/stata_analysis/output/stata_results.tex'} | params=[]
+2026-12-14 11:31:14 | WARNING  | __main__:<module>:12 | use_stata is false: writing the Stata table with python instead

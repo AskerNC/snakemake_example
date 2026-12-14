@@ -1,0 +1,17 @@
+name: a313_snake
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.13
+  - snakemake
+  - loguru
+  - pandas
+  - numpy
+  - statsmodels
+  - matplotlib
+  - ipython
+  - pyyaml
+  - graphviz   # dot, for the DAG
+  - pandoc     # for the markdown documents
+# afterwards, from the project folder: pip install -e .

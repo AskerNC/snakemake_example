@@ -1,1 +1,6 @@
 snakemake
+loguru
+pandas
+matplotlib
+ipython
+pyyaml

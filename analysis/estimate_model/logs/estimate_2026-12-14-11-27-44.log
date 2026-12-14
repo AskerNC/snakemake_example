@@ -1,0 +1,2 @@
+2026-12-14 11:27:44 | INFO     | project_setup:file_setup:322 | Logging configured for rule 'estimate' | input={'sim_data_shocked': 'C:/Users/hms467/Dropbox/github/snakemake_example/data/dgp/add_shocks/sub_sim_data_shocked.csv'} | output={'estimates': 'C:/Users/hms467/Dropbox/github/snakemake_example/analysis/estimate_model/output/sub_estimates.txt'} | params={'model': 'ols'}
+2026-12-14 11:27:44 | INFO     | __main__:<module>:19 | Estimated ols on 100 observations

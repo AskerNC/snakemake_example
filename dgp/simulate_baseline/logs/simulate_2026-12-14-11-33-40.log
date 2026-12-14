@@ -1,0 +1,17 @@
+2026-12-14 11:33:40 | INFO     | project_setup:file_setup:322 | Logging configured for rule 'simulate' | input=[] | output={'sim_data': 'C:/Users/hms467/Dropbox/github/snakemake_example/data/dgp/simulate_baseline/sim_data.csv'} | params={'n_obs': 1000, 'seed': 42}
+2026-12-14 11:33:40 | INFO     | __main__:<module>:21 | DataFrame:
+       x    y
+0   0.77 0.06
+1   0.44 0.46
+2   0.86 0.13
+3   0.70 0.15
+4   0.09 0.63
+..   ...  ...
+995 0.44 0.75
+996 0.64 0.29
+997 0.00 0.34
+998 0.99 0.85
+999 0.28 0.52
+
+[1000 rows x 2 columns]
+2026-12-14 11:33:40 | SUCCESS  | __main__:<module>:25 | Simulate finished

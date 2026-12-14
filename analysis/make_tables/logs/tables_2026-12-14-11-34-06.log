@@ -1,0 +1,2 @@
+2026-12-14 11:34:06 | INFO     | project_setup:file_setup:322 | Logging configured for rule 'tables' | input={'estimates': 'C:/Users/hms467/Dropbox/github/snakemake_example/analysis/estimate_model/output/estimates.txt'} | output={'final_tables': 'C:/Users/hms467/Dropbox/github/snakemake_example/analysis/make_tables/output/final_tables.txt'} | params=[]
+2026-12-14 11:34:06 | SUCCESS  | __main__:<module>:25 | Table written

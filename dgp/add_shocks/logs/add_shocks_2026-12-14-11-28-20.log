@@ -1,0 +1,3 @@
+2026-12-14 11:28:20 | INFO     | project_setup:file_setup:322 | Logging configured for rule 'shocks' | input={'sim_data': 'C:/Users/hms467/Dropbox/github/snakemake_example/data/dgp/simulate_baseline/sim_data.csv', 'shocks_funcs': 'C:/Users/hms467/Dropbox/github/snakemake_example/dgp/add_shocks/code/shocks_funcs.py'} | output={'sim_data_shocked': 'C:/Users/hms467/Dropbox/github/snakemake_example/data/dgp/add_shocks/sim_data_shocked.csv'} | params={'constant': 0.5}
+2026-12-14 11:28:20 | INFO     | shocks_funcs:test_function:5 | Test function in shocks_funcs.py called successfully.
+2026-12-14 11:28:20 | INFO     | __main__:<module>:17 | Applied shock with constant: 0.5

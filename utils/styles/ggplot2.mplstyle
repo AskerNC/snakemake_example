@@ -1,0 +1,13 @@
+# Colors and grid in the style of R's ggplot2 (applied after paper.mplstyle)
+axes.facecolor: EBEBEB
+axes.edgecolor: white
+axes.grid: True
+axes.axisbelow: True
+axes.prop_cycle: cycler('color', ['F8766D', '00BFC4', '7CAE00', 'C77CFF', 'CD9600', '00A9FF'])
+grid.color: white
+grid.linewidth: 0.8
+xtick.color: 4D4D4D
+ytick.color: 4D4D4D
+xtick.direction: out
+ytick.direction: out
+legend.frameon: False

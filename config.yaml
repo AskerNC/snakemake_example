@@ -1,5 +1,19 @@
+# 1: run on a subsample. Data and output files get a 'sub_' prefix, so the full-sample
+# results are never overwritten. Override from the command line: snakemake -c4 --config sub=1
+sub: 0
+
+# false: skip Stata and let a python stand-in write the Stata output (for machines without a
+# Stata license). Override from the command line: snakemake -c4 --config use_stata=False
+use_stata: true
+
+stata:
+  # folder with the Stata executable, used if the environment variable STATAPATH is not set
+  path: "C:/Program Files/StataNow19"
+  exe: "StataMP-64"
+
 dgp:
   n_obs: 1000
+  n_obs_sub: 100
   seed: 42
   constant: 0.5
 
